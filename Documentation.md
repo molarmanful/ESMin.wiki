@@ -22,7 +22,7 @@ ESMin has a stack, but is not entirely built around it (unlike CJam or most othe
 ```
 ī //Infinity
 ü //[]._ or undefined
-М //Math
+М //math - using the math.js library
 Ϛ //String
 Ѧ //Array
 П //Number

@@ -43,8 +43,9 @@ In addition, the global objects above have methods that are aliased to one Unico
 - You can use `⦃` instead of `${`.
 - You can use `…` instead of `...`.
 - You can use `˖˗×÷٪` instead of their respective assignment operators, and `⧺` and `‡` instead of the increment/decrement operators.
-- You can use `¡` instead of `!!`, and `≔≠≤≥⅋ǁ` instead of the logical operators.
+- You can use `¡` instead of `!!`, and `≔≠≤≥⅋ǁ` instead of the normal logical operators.
 - You can use `↺` instead of `for(`.
 - You can use `Ʀ` instead of `return ` (note the trailing space!).
 - You can use `²` and `³` for squaring and cubing numbers, and `ⁿ` (use as `5ⁿ6`) for general exponents.
 - You can use `√` and `∛` for square rooting and cube rooting numbers.
+- You can use `¼ ½ ¾ ⅐ ⅑ ⅒ ⅓ ⅔ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅛ ⅜ ⅝ ⅞` instead of their respective normal Javascript equivalents.

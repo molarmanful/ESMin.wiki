@@ -1,1 +1,45 @@
-**WORK IN PROGRESS**
+#Ξ
+ESMin has a stack, but is not entirely built around it (unlike CJam or most other stack-based languages). Ξ can be used as an alternative to variable declaration, and input representations are stored as the first 2 items in Ξ. In addition, several functions push to Ξ. If an output function is not found, then Ξ is automatically outputted at the end of the program.
+#I/O
+```
+î //this is an array representation of the input - split along newlines
+ï //this is a string representation of the input
+ô //this is the output function
+```
+#Reading the Source Code
+```
+ℹ⬮ //returns i⬮ and pushes it to Ξ
+ï.xyz,ℹ1 //returns . and pushes it to Ξ
+```
+#Operations for Ξ
+```
+ᵖ //push to Ξ
+ᵍ //get from stack
+ʳ //remove from stack
+ᶜ //clear stack
+```
+#Aliasing
+```
+ī //Infinity
+ü //[]._ or undefined
+М //Math
+Ϛ //String
+Ѧ //Array
+П //Number
+Ø //Object
+Ĵ //JSON
+ɼ //RegExp
+Ɗ //Date
+ɘ //decompress using LZString
+```
+In addition, the global objects above have methods that are aliased to one Unicode char. To see these alias pairings, go to the [interpreter](http://molarmanful.github.io/ESMin/interpreter.html), open the console, type `/*METHOD NAME HERE*/.prototype`, and click the Array result. The contents should pop up to the right.
+#Syntax changes
+- For methods `ᵖᵍʳᶜôℹΣɘϚѦПØɼƊ`, you can do something like `ᵖ5` or `ᵍ20` instead of `ᵖ(5)` or `ᵍ(20)`.
+- For methods `ᵖᵍʳᶜôℹΣɘϚѦПØɼƊ`, you can use `⦆`. Example: ôx*5⦆
+- You can use `⬮` instead of `()`, and `⬯` instead of `(\`\`)`.
+- You can use `⇏` (aka the overkill arrow) instead of `(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z,A,B,C,D,E,F,G,H,I,J,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z)=>`, `↛` instead of `=(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z,A,B,C,D,E,F,G,H,I,J,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z)=>`, `↪` instead of `($,_,ã)=>`, `⤤` instead of `=($,_,ã)=>`, and `→` instead of `=>`.
+- You can use `“` instead of `(\`` and `”` instead of `\`)`. `‘` and `’` represent escaped forms of the previously mentioned double-quotes.
+- You can use `⸨` and `⸩` instead of `((` and `))`, and `⎛` and `⎞` instead of `(/` and `/)`.
+- You can use `⦃` instead of `${`.
+- You can use `…` instead of `...`.
+- You can use `˖˗×÷٪` instead of their respective assignment operators, and `⧺` and `‡` instead of the increment/decrement operators.

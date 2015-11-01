@@ -1,5 +1,5 @@
 #Ξ
-ESMin has a stack, but is not entirely built around it (unlike CJam or most other stack-based languages). Ξ can be used as an alternative to variable declaration, and input representations are stored as the first 2 items in Ξ. In addition, several functions push to Ξ. If an output function is not found, then Ξ is automatically outputted at the end of the program.
+ESMin has a stack, but is not entirely built around it (unlike CJam or most other stack-based languages). Ξ is a Javascript array. It can be used as an alternative to variable declaration, and input representations are stored as the first 2 items in Ξ. In addition, several functions push to Ξ. If an output function is not found, then Ξ is automatically outputted at the end of the program.
 #I/O
 ```
 î //this is an array representation of the input - split along newlines

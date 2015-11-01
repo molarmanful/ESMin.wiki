@@ -14,9 +14,9 @@ ESMin has a stack, but is not entirely built around it (unlike CJam or most othe
 #Operations for Ξ
 ```
 ᵖ //push to Ξ
-ᵍ //get from stack
-ʳ //remove from stack
-ᶜ //clear stack
+ᵍ //get from Ξ
+ʳ //remove from Ξ
+ᶜ //clear Ξ
 ```
 #Aliasing
 ```

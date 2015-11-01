@@ -34,7 +34,7 @@ ESMin has a stack, but is not entirely built around it (unlike CJam or most othe
 ```
 In addition, the global objects above have methods that are aliased to one Unicode char. To see these alias pairings, go to the [interpreter](http://molarmanful.github.io/ESMin/interpreter.html), open the console, type `/*METHOD NAME HERE*/.prototype`, and click the Array result. The contents should pop up to the right.
 #Syntax changes
-- For methods `ᵖᵍʳᶜôℹΣɘϚѦПØɼƊ`, you can do something like `ᵖ5` or `ᵍ20` instead of `ᵖ(5)` or `ᵍ(20)`.
+- For methods `ᵖᵍʳᶜôℹΣɘϚѦПØɼƊ`, you can use something like `ᵖ5` or `ᵍ20` instead of `ᵖ(5)` or `ᵍ(20)`.
 - For methods `ᵖᵍʳᶜôℹΣɘϚѦПØɼƊ`, you can use `⦆`. Example: ôx*5⦆
 - You can use `⬮` instead of `()`, and `⬯` instead of `(\`\`)`.
 - You can use `⇏` (aka the overkill arrow) instead of `(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z,A,B,C,D,E,F,G,H,I,J,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z)=>`, `↛` instead of `=(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z,A,B,C,D,E,F,G,H,I,J,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z)=>`, `↪` instead of `($,_,ã)=>`, `⤤` instead of `=($,_,ã)=>`, and `→` instead of `=>`.
@@ -43,3 +43,8 @@ In addition, the global objects above have methods that are aliased to one Unico
 - You can use `⦃` instead of `${`.
 - You can use `…` instead of `...`.
 - You can use `˖˗×÷٪` instead of their respective assignment operators, and `⧺` and `‡` instead of the increment/decrement operators.
+- You can use `¡` instead of `!!`, and `≔≠≤≥⅋ǁ` instead of the logical operators.
+- You can use `↺` instead of `for(`.
+- You can use `Ʀ` instead of `return ` (note the trailing space!).
+- You can use `²` and `³` for squaring and cubing numbers, and `ⁿ` (use as `5ⁿ6`) for general exponents.
+- You can use `√` and `∛` for square rooting and cube rooting numbers.

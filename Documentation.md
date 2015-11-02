@@ -35,7 +35,7 @@ In addition, the global objects above have methods that are aliased to one Unico
 #Syntax changes
 - For methods `ᵖᵍʳᶜôℹΣɘϚѦПØɼƊ`, you can use something like `ᵖ5` or `ᵍ20` instead of `ᵖ(5)` or `ᵍ(20)`.
 - For methods `ᵖᵍʳᶜôℹΣɘϚѦПØɼƊ`, you can use `⦆`. Example: ôx*5⦆
-- You can use `⬮` instead of `()`, and `⬯` instead of `(\`\`)`.
+- You can use `⬮` instead of `()`, and `⬯` instead of ```(``)```.
 - You can use `⇏` (aka the overkill arrow) instead of `(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z,A,B,C,D,E,F,G,H,I,J,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z)=>`, `↛` instead of `=(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z,A,B,C,D,E,F,G,H,I,J,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z)=>`, `↪` instead of `($,_,ã)=>`, `⤤` instead of `=($,_,ã)=>`, and `→` instead of `=>`.
 - You can use `“` instead of `(\`` and `”` instead of `\`)`. `‘` and `’` represent escaped forms of the previously mentioned double-quotes.
 - You can use `⸨` and `⸩` instead of `((` and `))`, and `⎛` and `⎞` instead of `(/` and `/)`.

@@ -1,3 +1,4 @@
+**NOTE:** You will probably gain more knowledge of 𝔼𝕊𝕄𝕚𝕟 through looking at the interpreter source rather than at this documentation.
 #Ξ
 𝔼𝕊𝕄𝕚𝕟 has a stack, but is not entirely built around it (unlike CJam or most other stack-based languages). Enter Ξ, a glorified Javascript array. It can be used as an alternative to variable declaration, and input representations are stored as the first 2 items in Ξ. In addition, several functions push to Ξ. If an output function is not found, then Ξ is automatically outputted at the end of the program.
 #I/O

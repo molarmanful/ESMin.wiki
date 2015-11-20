@@ -14,7 +14,7 @@ There are 2 kinds of output: implicit and explicit.
 ì- ï[2]
 ô- output: if param is passed, output param ; otherwise, output stack contents
 ℹ- push/return source: if param is passed, output char at index of param ; otherwise output entire source code
-Ξ- the stack (an array that can be modified with special operations)
+Ξ- the stack/an array that can be modified with special operations
 ᵖ- push params to the stack
 ᵍ- get from stack at index
 ʳ- remove from stack at index
@@ -30,7 +30,7 @@ There are 2 kinds of output: implicit and explicit.
 М- math.js library
 Ϛ- String
 Ѧ- Array
-Ѩ- underscore.js library
+Ѩ- Lodash library
 П- Number
 Ø- Object
 ʝ- JSON
@@ -38,11 +38,11 @@ There are 2 kinds of output: implicit and explicit.
 Ɽ- XRegExp library
 Ḍ- Date
 ש- window
-ξ- underscore.string library
+ᶊ- underscore.string library
 ᴙ- reverse string
 ë- eval
 ```
-Any objects `[Ϛ,Ѧ,П,Ø,ɼ,Ḍ,ξ,Ѩ,Ɽ]` will have aliased prototype functions. Any objects `[М,Ϛ,Ѧ,П,Ø,ʝ,ɼ,Ḍ,Ѩ,ξ,ש]` will have aliased functions. All aliases start from the char `ø` and proceed up one Unicode value from there. To see these alias names, open up the Javascript console on the interpreter and type in your object (adding the trailing `.prototype` if necessary). Press enter, click on the result, and browse through the box with all keys/values of the object.
+Any objects `[Ϛ,Ѧ,П,Ø,ɼ,Ḍ,ᶊ,Ѩ,Ɽ]` will have aliased prototype functions. Any objects `[М,Ϛ,Ѧ,П,Ø,ʝ,ɼ,Ḍ,Ѩ,ξ,ש]` will have aliased functions. All aliases start from the char `ø` and proceed up one Unicode value from there. To see these alias names, open up the Javascript console on the interpreter and type in your object (adding the trailing `.prototype` if necessary). Press enter, click on the result, and browse through the box with all keys/values of the object.
 #Numbers
 ##Base-256 Aliases
 There are Javascript variables for numbers 0-256. To see the variable's name, type in `nchars[desired number]` in the interpreter's JS console and press enter.
